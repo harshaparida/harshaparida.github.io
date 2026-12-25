@@ -1,0 +1,845 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshabardhana Parida | Research Portfolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #0f2a52;
+            margin: 0;
+            line-height: 1.6;
+            color: #1b2433;
+        }
+
+        .container {
+            width: 95%;
+            max-width: 1300px;
+            margin: auto;
+            background-color: white;
+            padding: 25px;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            padding: 18px 0;
+            border-bottom: 1px solid #ddd;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #1d4a85;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #b08a3e;
+        }
+
+        /* Dropdown */
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropbtn {
+            cursor: pointer;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            min-width: 220px;
+            background-color: white;
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+            border-top: 3px solid #b08a3e;
+            border-radius: 4px;
+            z-index: 1000;
+        }
+
+        .dropdown-content a {
+            display: block;
+            padding: 10px 15px;
+            font-weight: normal;
+            white-space: nowrap;
+        }
+
+        .dropdown-content a:hover {
+            background-color: #e9f0f9;
+            color: #1d4a85;
+        }
+
+        .dropdown:hover .dropdown-content,
+        .dropdown:focus-within .dropdown-content {
+            display: block;
+        }
+
+        /* Introduction */
+        .intro {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 25px;
+            gap: 25px;
+        }
+
+        .intro-text {
+            text-align: center;
+            flex: 1;
+        }
+
+        .intro h1 {
+            color: #1d4a85;
+            font-family: Georgia, serif;
+            font-size: 36px;
+        }
+
+        .intro img {
+            width: 220px;
+            height: 245px;
+            object-fit: contain;
+        }
+
+        .intro-links a {
+            margin: 0 8px;
+        }
+
+        h2 {
+            color: #1d4a85;
+            font-family: Georgia, serif;
+            border-bottom: 3px solid #b08a3e;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #1b2433;
+        }
+
+        section {
+            padding: 20px;
+        }
+
+        .research {
+            background-color: #e9f0f9;
+            padding: 25px;
+            border-top: 1px solid #d5deeb;
+            border-bottom: 1px solid #d5deeb;
+        }
+
+        .research li {
+            margin-bottom: 5px;
+        }
+
+        .item {
+            margin-bottom: 30px;
+        }
+
+        .details {
+            color: #546178;
+            font-size: 15px;
+        }
+
+        .project-link {
+            margin-top: 8px;
+        }
+
+        .project-link a {
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .project-link a:hover {
+            color: #b08a3e;
+            text-decoration: underline;
+        }
+
+        a {
+            color: #1d4a85;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #546178;
+            border-top: 1px solid #d5deeb;
+        }
+        /* Education timeline */
+.timeline {
+    position: relative;
+    margin: 20px 0 0 10px;
+    padding-left: 30px;
+    border-left: 3px solid #d5deeb;
+}
+
+.tl-entry {
+    position: relative;
+    margin-bottom: 26px;
+}
+
+.tl-entry::before {
+    content: "";
+    position: absolute;
+    left: -42px;
+    top: 8px;
+    width: 16px;
+    height: 16px;
+    box-sizing: border-box;
+    background: #1d4a85;
+    border: 3px solid #fff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 2px #1d4a85;
+}
+
+.tl-entry.current::before {
+    background: #b08a3e;
+    box-shadow: 0 0 0 2px #b08a3e;
+}
+
+.tl-year {
+    display: inline-block;
+    background: #e9f0f9;
+    color: #1d4a85;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 2px 12px;
+    border-radius: 99px;
+    margin-bottom: 8px;
+}
+
+.tl-year.current {
+    background: #b08a3e;
+    color: #fff;
+}
+
+.tl-card {
+    background: #fff;
+    border: 1px solid #d5deeb;
+    border-left: 4px solid #1d4a85;
+    border-radius: 6px;
+    padding: 14px 18px;
+}
+
+.tl-card h3 {
+    margin: 0 0 4px;
+    font-size: 1.1rem;
+}
+
+.tl-card p {
+    margin: 2px 0;
+}
+
+.tl-note {
+    color: #1d4a85;
+    font-weight: bold;
+}
+.tags {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tags li {
+    background: #fff;
+    color: #1d4a85;
+    border: 1px solid #1d4a85;
+    padding: 6px 16px;
+    border-radius: 99px;
+    margin: 0;
+}
+
+        /* Mobile */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+                padding: 10px;
+            }
+
+            nav {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .dropdown-content {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .intro {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+
+            .intro img {
+                width: 180px;
+                height: 200px;
+            }
+
+            .intro h1 {
+                font-size: 28px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+
+        <div class="dropdown">
+            <a href="#sections" class="dropbtn">Sections ▾</a>
+
+            <div class="dropdown-content">
+                <a href="#research-interests">Research Interests</a>
+                <a href="#education">Education</a>
+                <a href="#research">Research Experience</a>
+                <a href="#experience">Industry Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#coursework">Relevant Coursework</a>
+            </div>
+        </div>
+
+        <a href="#contact">Contact</a>
+        <a href="cv.pdf">CV</a>
+    </nav>
+
+    <!-- Introduction -->
+    <div class="intro" id="home">
+
+        <div class="intro-text">
+
+            <h1>Harshabardhana Parida</h1>
+
+            <p>
+                <a href="mailto:harshabardhanaparida@gmail.com">
+                    harshabardhanaparida@gmail.com
+                </a>
+            </p>
+
+            <p>
+                M.Tech CSE (AI &amp; ML) Student
+                <br>
+                VIT Chennai, Tamil Nadu, India
+            </p>
+
+            <p class="intro-links">
+                <a href="https://www.linkedin.com/in/harshaparida"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+                |
+
+                <a href="https://github.com/harshaparida"
+                   target="_blank" rel="noopener noreferrer">GitHub</a>
+            </p>
+
+        </div>
+
+        <img src="photo.jpeg" alt="Harshabardhana Parida">
+
+    </div>
+
+    <!-- About -->
+    <section>
+
+        <h2>About Me</h2>
+
+        <p>
+            I am an M.Tech student in Computer Science and
+            Engineering (Artificial Intelligence and Machine
+            Learning) at Vellore Institute of Technology,
+            Chennai. I completed my B.Tech in Computer Science
+            and Engineering from XIM University, Bhubaneswar.
+        </p>
+
+        <!-- <p>
+            My research interests include Machine Learning,
+            Deep Learning, Multimodal Learning, Computer Vision,
+            Image Processing, Medical Image Processing,
+            Graph Neural Networks, Explainable AI, and
+            Parallel and High-Performance Computing.
+        </p> -->
+
+        <p>
+            My interests lie in applying machine learning and deep learning
+to computer vision and image processing problems, with an
+emphasis on efficient and interpretable models.
+        </p>
+
+    </section>
+
+    <!-- Research Interests -->
+    <section id="research-interests" class="research">
+
+        <h2>Research Interests</h2>
+
+        <ul class="tags">
+            <li>Machine Learning</li>
+            <li>Deep Learning</li>
+            <li>Computer Vision</li>
+            <li>Image Processing</li>
+            <li>Medical Image Processing</li>
+            <li>Graph Neural Networks</li>
+            <li>Parallel and High-Performance Computing</li>
+        </ul>
+
+    </section>
+
+    <!-- Education -->
+        <!-- Education -->
+    <section id="education">
+
+        <h2>Education</h2>
+
+        <div class="timeline">
+
+            <div class="tl-entry current">
+                <span class="tl-year current">2026 – Present</span>
+                <div class="tl-card">
+                    <h3>M.Tech in Computer Science and Engineering
+                        (Artificial Intelligence and Machine Learning)</h3>
+                    <p class="details">Vellore Institute of Technology, Chennai</p>
+                    <p class="details">Chennai, Tamil Nadu</p>
+                </div>
+            </div>
+
+            <div class="tl-entry">
+                <span class="tl-year">2022 – 2026</span>
+                <div class="tl-card">
+                    <h3>B.Tech in Computer Science and Engineering</h3>
+                    <p class="details">XIM University</p>
+                    <p class="details">Bhubaneswar, Odisha</p>
+                </div>
+            </div>
+
+            <div class="tl-entry">
+                <span class="tl-year">2020 – 2022</span>
+                <div class="tl-card">
+                    <h3>Higher Secondary (CHSE)</h3>
+                    <p class="details">Shakti H.S School</p>
+                    <p class="details">Katak, Odisha</p>
+                </div>
+            </div>
+
+            <div class="tl-entry">
+                <span class="tl-year">Up to 2020</span>
+                <div class="tl-card">
+                    <h3>High School (CBSE)</h3>
+                    <p class="details">St. Xavier's High School</p>
+                    <p class="details">Katak, Odisha</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Research Experience -->
+    <section id="research">
+
+        <h2>Research Experience</h2>
+
+        <div class="item">
+
+            <h3>Multimodal ADHD Classification (Manuscript in Preparation)</h3>
+
+            <p class="details">
+                2026 | School of CSE, VIT Chennai
+                <br>
+                Supervisor: Dr. A. Vijayalakshmi
+            </p>
+
+            <ul>
+                <li>
+                    Developed a multimodal framework for ADHD
+                    versus typically developing control
+                    classification using resting-state fMRI,
+                    structural MRI, and phenotypic features
+                    from the ADHD-200 dataset.
+                </li>
+
+                <li>
+                    Built modality-specific feature encoders,
+                    graph attention networks, and cross-modal
+                    attention with gradient reversal and
+                    population graph attention.
+                </li>
+
+                <li>
+                    Evaluated the model using three repetitions
+                    of five-fold stratified cross-validation
+                    under a pooled-site protocol, achieving
+                    approximately 64% accuracy with the
+                    cross-attention configuration.
+                </li>
+
+                <li>
+                    Compared different fusion strategies and
+                    classifiers and used explainable AI to
+                    analyze feature contributions, modality
+                    interactions, and brain connectivity patterns.
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="item">
+
+            <h3>Parallel K-Means for Customer Segmentation (Manuscript in Preparation)</h3>
+
+            <p class="details">
+                2026 | School of CSE, VIT Chennai
+                <br>
+                Supervisor: Dr. Christopher Columbus C.
+            </p>
+
+            <ul>
+                <li>
+                    Co-authored a manuscript benchmarking serial,
+                    OpenMP, MPI, and hybrid MPI+OpenMP implementations
+                    of K-Means on a 2-million-row Instacart dataset.
+                </li>
+
+                <li>
+                    Achieved 3.49× speedup using OpenMP
+                    thread-local accumulators at four threads
+                    and approximately 5.4× speedup at 24 threads.
+                </li>
+
+                <li>
+                    Achieved 1.97× speedup using MPI on three VMs
+                    and 4.78× speedup using hybrid MPI+OpenMP
+                    at 12 workers.
+                </li>
+
+                <li>
+                    Analyzed synchronization overhead and
+                    implemented parallel K-Means++ seeding,
+                    reducing convergence iterations by 20%
+                    on synthetic data.
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="item">
+
+            <h3>Hierarchical Multilevel Stacking Framework for ASD Classification</h3>
+
+            <p class="details">
+                2025 – 2026 | School of CSE, XIM University
+                <br>
+                Supervisor: Dr. Swarup Chattopadhyay
+            </p>
+
+            <ul>
+                <li>
+                    Designed a hierarchical multilevel stacking framework
+                    for autism spectrum disorder classification, integrating
+                    resting-state fMRI functional connectivity matrices,
+                    structural MRI anatomical features, and phenotypic
+                    variables from the ABIDE dataset of 654 subjects.
+                </li>
+
+                <li>
+                    Introduced a five-layer stacking framework consisting
+                    of base learners, meta-learners, interaction features,
+                    aggregation, and threshold optimization. Achieved
+                    77.22% accuracy, AUC of 0.8199, and F1-score of 0.7654,
+                    outperforming SVM, MLP, and CNN baselines.
+                </li>
+
+                <li>
+                    Future work includes identifying discriminative brain
+                    edges, incorporating larger multi-site datasets, and
+                    extending the framework to multi-class ASD severity
+                    classification.
+                </li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Industry Experience -->
+    <section id="experience">
+
+        <h2>Industry Experience</h2>
+
+        <div class="item">
+
+            <h3>Data Analyst Intern - Elevate Labs</h3>
+
+            <p class="details">2024</p>
+
+            <ul>
+                <li>
+                    Built a real-time sentiment analysis pipeline
+                    for Samsung social media data using Tweepy API,
+                    VADER (NLTK), and Pandas.
+                </li>
+
+                <li>
+                    Automated tweet retrieval, preprocessing,
+                    and sentiment scoring.
+                </li>
+
+                <li>
+                    Designed an interactive Tableau dashboard
+                    to visualize sentiment distribution and
+                    keyword trends.
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="item">
+
+            <h3>Machine Learning Intern - Wayspire</h3>
+
+            <p class="details">2023</p>
+
+            <ul>
+                <li>
+                    Developed a YOLOv8-based object detection
+                    model for image prediction tasks.
+                </li>
+
+                <li>
+                    Gained practical experience in computer
+                    vision pipelines and model optimization.
+                </li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="item">
+
+            <h3>RK-Sentinel: Host Intrusion Detection Framework</h3>
+
+            <p class="details">
+                Bash, Python, rkhunter, HMAC, MITRE ATT&CK
+            </p>
+
+            <p class="project-link">
+                <a href="https://github.com/harshaparida/RK-Sentinel"
+                   target="_blank" rel="noopener noreferrer">GitHub | View Code</a>
+            </p>
+
+            <ul>
+                <li>
+                    Built a host intrusion detection framework
+                    using rkhunter and custom detectors for
+                    hidden processes, listening ports, setuid
+                    files, and persistence mechanisms.
+                </li>
+
+                <li>
+                    Implemented an HMAC-signed baseline vault
+                    for file integrity verification.
+                </li>
+
+                <li>
+                    Created 10 benign, reversible attack scenarios
+                    mapped to MITRE ATT&CK and an orchestrator
+                    that runs 99 automated experiments.
+                </li>
+
+                <li>
+                    Recorded detection results, detection time,
+                    and resource usage in summary reports.
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="item">
+
+            <h3>ExamEye: AI-Powered Online Proctoring System</h3>
+
+            <p class="details">
+                Python, OpenCV, YOLOv5, Flask
+            </p>
+
+            <p class="project-link">
+                <a href="https://github.com/harshaparida/ExamEye"
+                   target="_blank" rel="noopener noreferrer">GitHub | View Code</a>
+            </p>
+
+            <ul>
+                <li>
+                    Built a real-time proctoring system to detect
+                    suspicious behaviours such as head motion,
+                    multiple persons, and unauthorized objects.
+                </li>
+
+                <li>
+                    Integrated a live dashboard for event logging
+                    and instructor reports.
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="item">
+
+            <h3>ResumeXpert</h3>
+
+            <p class="details">
+                Flask, Python, HTML, CSS, JavaScript,
+                MySQL, Google Gemini API
+            </p>
+
+            <p class="project-link">
+                <a href="https://github.com/harshaparida/ResumeXpert"
+                   target="_blank" rel="noopener noreferrer">GitHub | View Code</a>
+            </p>
+
+            <ul>
+                <li>
+                    Built a resume analyzer and job matcher
+                    with OCR-based resume parsing and ATS scoring.
+                </li>
+
+                <li>
+                    Implemented job recommendations and
+                    candidate management features.
+                </li>
+            </ul>
+
+        </div>
+
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills">
+
+        <h2>Technical Skills</h2>
+
+        <p>
+            <b>Programming:</b>
+            Python, C, SQL
+        </p>
+
+        <p>
+            <b>Machine Learning:</b>
+            PyTorch, Scikit-learn
+        </p>
+
+        <p>
+            <b>Computer Vision:</b>
+            OpenCV, YOLOv5, YOLOv8
+        </p>
+
+        <p>
+            <b>Data Analysis:</b>
+            Pandas, NumPy, Matplotlib, Seaborn, Tableau
+        </p>
+
+        <p>
+            <b>Parallel Computing:</b>
+            OpenMP, MPI
+        </p>
+
+        <p>
+            <b>Tools:</b>
+            Git, VS Code, Linux, Jupyter Notebook
+        </p>
+
+    </section>
+
+    <!-- Relevant Coursework -->
+    <section id="coursework">
+
+        <h2>Relevant Coursework</h2>
+        <ul class="tags">
+            <li>Machine Learning and Applications</li>
+            <li>Deep Learning and Reinforcement Learning</li>
+            <li>Generative AI and Large Language Models</li>
+            <li>Text and Speech Analytics</li>
+            <li>Data Structures and Algorithm Analysis</li>
+            <li>Operating Systems</li>
+            <li>Computer Networks</li>
+            <li>Computer Architecture and Organization</li>
+            <li>Database Modeling and Design</li>
+            <li>Artificial Intelligence</li>
+            <li>Computer Vision and Image Processing</li>
+            <li>Data Warehousing and Data Mining</li>
+            <li>Soft Computing</li>
+            <li>Information Retrieval</li>
+            <li>Social Network Analysis</li>
+            <li>Optimization Techniques</li>     
+            <li>Software Engineering</li>
+            <li>Wireless Sensor Network</li>
+        </ul>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+
+        <h2>Contact</h2>
+
+        <p>
+            <b>Location:</b>
+            Katak, Odisha, India
+        </p>
+
+        <p>
+            <b>Email:</b>
+            <a href="mailto:harshabardhanaparida@gmail.com">
+                harshabardhanaparida@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <a href="https://orcid.org/0009-0000-0263-6385"
+               target="_blank" rel="noopener noreferrer">ORCID</a>
+
+            |
+
+            <a href="https://www.linkedin.com/in/harshaparida"
+               target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+            |
+
+            <a href="https://github.com/harshaparida"
+               target="_blank" rel="noopener noreferrer">GitHub</a>
+
+            |
+
+            <a href="cv.pdf">CV (PDF)</a>
+        </p>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2026 Harshabardhana Parida. All rights reserved.
+    </footer>
+
+</div>
+
+</body>
+</html>
